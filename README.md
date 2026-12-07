@@ -42,34 +42,6 @@ Aplicação web estática, rápida e **100% client-side** para visualizar, inspe
         └── musica-e-geometria.xopp   # Exemplo isométrico e partitura musical
 ```
 
-## Como Publicar Online no GitHub Pages
-
-### Opção 1 — Pelo Terminal (Git CLI)
-
-1. Crie um repositório público vazio no GitHub (por exemplo, `xoppview`).
-2. Dentro desta pasta, execute:
-
-```bash
-git init
-git add .
-git commit -m "feat: publica site XoppView"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-git push -u origin main
-```
-
-3. No repositório no GitHub, vá em **Settings → Pages**:
-   - Em **Build and deployment → Source**, selecione **GitHub Actions** (o workflow `.github/workflows/deploy.yml` já está pronto!) ou **Deploy from a branch** (`main` / `/(root)`).
-4. Em ~1 minuto seu site estará online em:
-   `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/`
-
-### Opção 2 — Upload Direto pelo Navegador
-
-1. Crie um repositório público no GitHub.
-2. Clique em **Add file → Upload files** e arraste os arquivos e pastas (`index.html`, `404.html`, `manifest.json`, `.nojekyll`, `css/`, `js/`, `assets/`).
-3. Clique em **Commit changes**.
-4. Vá em **Settings → Pages → Branch: `main` / `/(root)` → Save**.
-
 ## Atalhos de Teclado
 
 | Tecla | Ação |
