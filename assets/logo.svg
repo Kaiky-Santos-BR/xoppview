@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="nibGrad" x1="28" y1="16" x2="50" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="28" height="36" rx="5" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.6"/>
+  <path d="M19 23H35M19 30H32M19 37H27" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+  <path d="M19 43C23 39 27 45 32 41C35 38.5 38 39 40 41" stroke="#FDE047" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M47.8 18.2L50.8 21.2C51.6 22 51.6 23.3 50.8 24.1L35.4 39.5L28.5 41.5L30.5 34.6L45.9 19.2C46.7 18.4 47 18.2 47.8 18.2Z" fill="url(#nibGrad)" stroke="#1E3A8A" stroke-opacity="0.25" stroke-width="1"/>
+  <path d="M28.5 41.5L32.1 40.4L29.6 37.9L28.5 41.5Z" fill="#0F172A"/>
+</svg>

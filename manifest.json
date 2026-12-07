@@ -1,0 +1,16 @@
+{
+  "name": "XoppView — Visualizador Xournal++",
+  "short_name": "XoppView",
+  "description": "Visualizador web profissional para cadernos Xournal++ (.xopp e .xoj) com suporte a camadas e exportação PNG/SVG/PDF.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c0f16",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
