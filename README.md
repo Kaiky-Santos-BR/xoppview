@@ -18,30 +18,6 @@ Aplicação web estática, rápida e **100% client-side** para visualizar, inspe
   - **XML Descomprimido**
 - **Abertura por URL:** Suporta `?demo=caderno-estudos` ou `?file=caminho/arquivo.xopp` para compartilhar links diretos de cadernos hospedados no seu repositório.
 
-## Estrutura do Projeto
-
-```text
-├── index.html                        # Página principal (entrada do GitHub Pages)
-├── 404.html                          # Página de erro amigável
-├── manifest.json                     # Manifesto web / PWA
-├── .nojekyll                         # Desativa processamento Jekyll no GitHub Pages
-├── .github/workflows/deploy.yml      # Deploy automático via GitHub Actions
-├── css/
-│   └── styles.css                    # Design system responsivo (Dark/Light + Print)
-├── js/
-│   ├── xopp-parser.js                # Parser XML/Gzip, renderizador Canvas HiDPI e exportador SVG
-│   ├── demo-data.js                  # Fallback offline dos cadernos de demonstração
-│   └── app.js                        # Controlador interativo da interface
-└── assets/
-    ├── logo.svg                      # Logotipo vetorial
-    ├── favicon.svg                   # Ícone da aba do navegador
-    ├── images/
-    │   └── og-preview.jpg            # Arte de destaque e OpenGraph (redes sociais)
-    └── samples/
-        ├── caderno-estudos.xopp      # Caderno exemplo (3 páginas, múltiplas camadas)
-        └── musica-e-geometria.xopp   # Exemplo isométrico e partitura musical
-```
-
 ## Atalhos de Teclado
 
 | Tecla | Ação |
