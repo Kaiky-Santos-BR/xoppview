@@ -1,7 +1,8 @@
 # XoppView — Visualizador online de Xournal++ (.xopp) gratuito no navegador
 
 🌐 **Acesse o site online:** https://kaiky-santos-br.github.io/xoppview/
-**Acesse o Zenodo: https://zenodo.org/records/24957653
+
+**Acesse o Zenodo:** https://zenodo.org/records/24957653
 
 ![Prévia do XoppView](assets/images/og-preview.jpg)
 
