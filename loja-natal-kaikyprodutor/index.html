@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KaikyProdutor Store — Especial de Natal | Keys Originais Steam & Xbox</title>
+  <meta name="description" content="Promoção de Natal KaikyProdutor Store: Keys originais Steam e Xbox até 90% OFF, ativação direta no Brasil sem VPN e pagamento instantâneo via PIX." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- TOPO NATAL -->
+  <div class="promo-bar">
+    <div class="promo-bar-inner">
+      <span>🎄 ESPECIAL DE NATAL KAIKYPRODUTOR • ATÉ 90% OFF EM KEYS ORIGINAIS STEAM & XBOX</span>
+      <span class="countdown-pill" id="natal-countdown">⏳ Carregando oferta...</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-icon">🎄</div>
+        <div class="brand-text">
+          <strong>KaikyProdutor Store</strong>
+          <span>Keys Originais • Sem VPN</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#catalogo">Ofertas de Natal</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#faq">Dúvidas (FAQ)</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-ghost cart-btn" id="btn-open-cart" type="button">
+          🛒 Carrinho <span class="cart-badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">🎅 Promoção de Natal • Estoque Limitado</div>
+          <h1>
+            Jogos Originais <span class="highlight">Steam & Xbox</span> com até 90% OFF neste Natal
+          </h1>
+          <p>
+            Ative diretamente na sua própria conta brasileira <strong>sem precisar de VPN</strong>.
+            Não é conta compartilhada! Pague via <strong>PIX instantâneo</strong> e receba sua key com suporte direto pelo <strong>WhatsApp ou E-mail</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#catalogo" class="btn btn-primary">🎁 Ver Ofertas de Natal</a>
+            <a href="#" id="hero-wa-link" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Falar no WhatsApp</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item">
+              <strong>🔑 100% Original</strong>
+              Key vitalícia na sua conta
+            </div>
+            <div class="trust-item">
+              <strong>🇧🇷 Sem VPN</strong>
+              Global e Brasil/LATAM
+            </div>
+            <div class="trust-item">
+              <strong>⚡ PIX na Hora</strong>
+              QR Code e Copia e Cola
+            </div>
+            <div class="trust-item">
+              <strong>🛡️ Suporte Direto</strong>
+              WhatsApp e E-mail
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <img src="assets/capa_batman_arkham.jpg" alt="Batman: Arkham Collection Promoção de Natal" />
+          <div class="showcase-meta">
+            <div>
+              <h3>Batman: Arkham Collection</h3>
+              <small>3 Jogos Completos • Key Steam Global</small>
+            </div>
+            <div class="showcase-price">
+              <span class="old">De R$ 372,15</span>
+              <span class="now">R$ 36,90</span>
+            </div>
+          </div>
+          <button class="btn btn-gold" id="btn-hero-buy" type="button" style="width:100%;margin-top:14px">
+            ⚡ Garantir Agora no PIX (90% OFF)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">🎮 Catálogo Especial de Natal</h2>
+            <p class="section-sub">Todas as keys são oficiais para ativar na sua própria conta (Steam ou Xbox).</p>
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-tabs" role="tablist">
+            <button class="filter-btn active" data-filter="all" type="button">Todos (10)</button>
+            <button class="filter-btn" data-filter="featured" type="button">🎄 Destaques Natal</button>
+            <button class="filter-btn" data-filter="steam" type="button">Steam (PC)</button>
+            <button class="filter-btn" data-filter="xbox" type="button">Xbox</button>
+          </div>
+
+          <div class="search-box">
+            <span>🔍</span>
+            <input id="search-input" type="search" placeholder="Buscar jogo (ex: Batman, Resident Evil)..." />
+          </div>
+        </div>
+
+        <div class="products-grid" id="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">⚡ Como comprar em 3 passos</h2>
+            <p class="section-sub">Simples, transparente e sem taxas escondidas.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Escolha seus jogos</h3>
+            <p>Clique em <strong>Comprar PIX</strong> no jogo desejado (ou adicione vários ao carrinho) e informe seu nome e e-mail de entrega.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Pague via PIX</h3>
+            <p>Escaneie o QR Code ou use o botão <strong>Copiar Código PIX</strong> no aplicativo do seu banco.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Receba e ative</h3>
+            <p>Envie o comprovante pelo botão do <strong>WhatsApp</strong> ou <strong>E-mail</strong> e receba sua key original para ativar na Steam ou Xbox!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">❓ Perguntas Frequentes</h2>
+            <p class="section-sub">Tire todas as suas dúvidas antes de garantir seu presente de Natal.</p>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>É conta compartilhada ou key original na minha conta?</summary>
+            <p>São <strong>100% keys digitais originais</strong> (código Steam ou código de 25 dígitos Xbox). O jogo fica para sempre na sua própria conta, com conquistas, atualizações e modo online oficiais.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Precisa usar VPN para ativar?</summary>
+            <p><strong>Não!</strong> Todos os jogos desta campanha de Natal são <strong>Global ou Brasil/LATAM</strong>, ativando normalmente em contas brasileiras sem VPN.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quanto tempo leva para receber a key após o PIX?</summary>
+            <p>Assim que você enviar o comprovante pelo WhatsApp ou E-mail após o PIX, validamos o pagamento e enviamos sua key rapidamente durante o horário de atendimento.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Posso comprar para dar de presente de Natal?</summary>
+            <p>Sim! Como enviamos o código digital (key), você pode repassar o código para quem quiser presentear ativar na conta Steam ou Xbox dela.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Como funciona a garantia?</summary>
+            <p>Todas as keys são adquiridas de fornecedores verificados. Por ser um código digital de uso único, não há reembolso após o envio da key, exceto em caso comprovado de código inválido — nesse caso damos suporte completo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--text)">KaikyProdutor Store</strong> — Especial de Natal 2026<br />
+        Keys originais Steam & Xbox • Pagamento via PIX
+      </div>
+      <div>
+        Suporte por E-mail: <a id="footer-email" href="mailto:kaikv250@gmail.com" style="color:var(--gold-soft)">kaikv250@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- OVERLAY -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- CARRINHO LATERAL -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrinho de compras">
+    <div class="drawer-header">
+      <h3>🛒 Seu Carrinho</h3>
+      <button class="icon-close" id="btn-close-cart" type="button" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="drawer-footer">
+      <div class="total-line">
+        <span>Total no PIX:</span>
+        <strong id="cart-total">R$ 0,00</strong>
+      </div>
+      <button class="btn btn-primary" id="btn-go-checkout" type="button" style="width:100%">
+        ⚡ Finalizar Compra no PIX
+      </button>
+    </div>
+  </aside>
+
+  <!-- MODAL CHECKOUT PIX -->
+  <div class="modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <div class="modal-box">
+      <div class="modal-top">
+        <h3 id="checkout-title">⚡ Finalizar Pedido via PIX</h3>
+        <button class="icon-close" id="btn-close-modal" type="button" aria-label="Fechar">✕</button>
+      </div>
+
+      <!-- ETAPA 1: DADOS DO CLIENTE -->
+      <div id="checkout-step-form">
+        <div class="order-summary-box" id="checkout-summary"></div>
+        <form id="checkout-form">
+          <div class="form-group">
+            <label for="buyer-name">Seu nome</label>
+            <input id="buyer-name" type="text" required placeholder="Ex: João Silva" />
+          </div>
+          <div class="form-group">
+            <label for="buyer-email">E-mail para receber sua Key</label>
+            <input id="buyer-email" type="email" required placeholder="Ex: seuemail@gmail.com" />
+          </div>
+          <button class="btn btn-gold" type="submit" style="width:100%">
+            Gerar QR Code PIX Instantâneo
+          </button>
+        </form>
+      </div>
+
+      <!-- ETAPA 2: QR CODE PIX + CONFIRMAÇÃO WHATSAPP / E-MAIL -->
+      <div id="checkout-step-pix" class="pix-panel" style="display:none">
+        <div class="order-id-badge" id="pix-order-id">PEDIDO #KPNATAL</div>
+        <p style="font-size:0.9rem;color:var(--text-muted)">
+          Escaneie o QR Code no app do seu banco ou copie o código PIX abaixo:
+        </p>
+
+        <div class="qr-wrap">
+          <img id="pix-qr-img" src="" alt="QR Code PIX KaikyProdutor Store" />
+        </div>
+
+        <textarea id="pix-code-text" class="pix-code-box" rows="3" readonly></textarea>
+
+        <button class="btn btn-primary" id="btn-copy-pix" type="button" style="width:100%">
+          📋 Copiar Código PIX (Copia e Cola)
+        </button>
+
+        <div class="confirm-actions">
+          <a id="btn-confirm-whatsapp" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" style="width:100%">
+            💬 Já paguei — Enviar Comprovante no WhatsApp
+          </a>
+          <a id="btn-confirm-email" href="#" class="btn btn-ghost" style="width:100%">
+            📧 Ou Enviar Comprovante por E-mail
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a class="wa-float" id="wa-float-link" href="#" target="_blank" rel="noopener">
+    💬 WhatsApp KaikyProdutor
+  </a>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
