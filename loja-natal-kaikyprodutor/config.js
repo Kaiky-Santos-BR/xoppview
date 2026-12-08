@@ -1,17 +1,17 @@
 // =========================================================================
-// CONFIGURAÇÃO DA LOJA — KAIKYPRODUTOR STORE (NATAL 2026)
+// CONFIGURAÇÃO DA LOJA — PRIMEKEY DIGITAL (KEYS, ASSINATURAS & DIGITAIS)
 // Edite apenas os campos abaixo para personalizar sua chave PIX e contatos!
 // =========================================================================
 
 window.STORE_CONFIG = {
-  storeName: "KaikyProdutor Store",
-  tagline: "Keys Originais Steam & Xbox • Especial de Natal",
+  storeName: "PrimeKey Digital",
+  tagline: "Keys Originais, Assinaturas & Produtos Digitais",
 
   // 1. DADOS DO PIX (obrigatório para gerar QR Code e Copia e Cola reais)
   // Pode ser seu e-mail, CPF, telefone (+55...) ou chave aleatória:
   pixKey: "kaikyv387@gmail.com",
-  pixMerchantName: "KAIKYPRODUTOR", // Máximo 25 letras, sem acentos
-  pixMerchantCity: "SAO PAULO",     // Máximo 15 letras, sem acentos
+  pixMerchantName: "PRIMEKEY DIGITAL", // Máximo 25 letras, sem acentos
+  pixMerchantCity: "SAO PAULO",        // Máximo 15 letras, sem acentos
 
   // 2. CONTATOS DE ATENDIMENTO E RECEBIMENTO DE COMPROVANTE
   // WhatsApp no formato internacional sem espaços/traços: 55 + DDD + número

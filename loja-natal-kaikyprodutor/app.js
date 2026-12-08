@@ -267,7 +267,7 @@
     if (!buyerName || !buyerEmail) return;
 
     const total = getCartTotal();
-    const orderId = "KPNATAL" + Math.floor(1000 + Math.random() * 9000);
+    const orderId = "PKNATAL" + Math.floor(1000 + Math.random() * 9000);
     const pixCode = generatePixPayload({
       pixKey: cfg.pixKey,
       merchantName: cfg.pixMerchantName,
@@ -281,10 +281,10 @@
       .join("\n");
 
     const confirmMsg =
-      `Olá KaikyProdutor! Acabei de fazer o PIX da Promoção de Natal 🎄\n\n` +
+      `Olá PrimeKey Digital! Acabei de fazer o PIX da Promoção de Natal 🎄\n\n` +
       `📦 Pedido: #${orderId}\n` +
       `👤 Nome: ${buyerName}\n` +
-      `📧 E-mail p/ receber a Key: ${buyerEmail}\n` +
+      `📧 E-mail p/ receber o produto: ${buyerEmail}\n` +
       `🎮 Itens:\n${itemsText}\n\n` +
       `💰 Valor total: ${formatBRL(total)}\n` +
       `Segue o comprovante do PIX abaixo!`;
@@ -299,7 +299,7 @@
 
     const mailBtn = document.getElementById("btn-confirm-email");
     mailBtn.href = `mailto:${cfg.supportEmail}?subject=${encodeURIComponent(
-      `[PEDIDO #${orderId}] Comprovante PIX - KaikyProdutor Store`
+      `[PEDIDO #${orderId}] Comprovante PIX - PrimeKey Digital`
     )}&body=${encodeURIComponent(confirmMsg)}`;
 
     document.getElementById("checkout-step-form").style.display = "none";
@@ -419,7 +419,7 @@
   });
 
   // Links dinâmicos de WhatsApp e E-mail
-  const defaultWaText = encodeURIComponent("Olá KaikyProdutor! Quero saber sobre os jogos da Promoção de Natal 🎄");
+  const defaultWaText = encodeURIComponent("Olá PrimeKey Digital! Quero saber sobre keys, assinaturas e ofertas de Natal 🎄");
   const waHref = `https://wa.me/${cfg.whatsappNumber}?text=${defaultWaText}`;
   document.getElementById("wa-float-link").href = waHref;
   document.getElementById("hero-wa-link").href = waHref;
